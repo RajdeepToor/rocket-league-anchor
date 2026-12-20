@@ -217,4 +217,4 @@ it impossible to tell what is causing a problem if something breaks.
 
 ---
 
-*rocket-league-anchor · Updated 2026-12-19 · Shared under the MIT License*
+*rocket-league-anchor · Updated 2026-12-20 · Shared under the MIT License*
